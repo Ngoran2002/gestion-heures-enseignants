@@ -1,0 +1,23 @@
+# Dépendances
+node_modules/
+server/node_modules/
+
+# Build
+dist/
+build/
+
+# Variables d'environnement — NE JAMAIS COMMITER
+.env
+server/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
